@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 130" role="img" aria-labelledby="title desc">
+<title id="title">Synthetic workshop budget</title>
+<desc id="desc">Of 120 dollars, 60 go to search, 40 to community and 20 remain unspent.</desc>
+<rect width="720" height="130" rx="14" fill="#0f172a"/>
+<g font-family="system-ui, sans-serif" font-size="16" fill="#f8fafc">
+<text x="24" y="32" font-weight="bold">Workshop budget</text>
+<text x="696" y="32" text-anchor="end">$120 available</text>
+<path fill="#38bdf8" d="M24 50h336v25H24z"/>
+<path fill="#2dd4bf" d="M360 50h224v25H360z"/>
+<path fill="#94a3b8" d="M584 50h112v25H584z"/>
+<text x="24" y="105">Search $60</text>
+<text x="360" y="105">Community $40</text>
+<text x="696" y="105" text-anchor="end">Unspent $20</text>
+</g></svg>

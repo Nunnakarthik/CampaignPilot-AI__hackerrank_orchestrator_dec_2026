@@ -140,7 +140,8 @@ class Scheduling(unittest.TestCase):
         from campaignpilot.planner import served_handoff
         from campaignpilot.media import digest
         with tempfile.TemporaryDirectory() as folder:
-            root=Path(folder)
+            # Match Archive's canonical root even when Windows supplies an 8.3 temp path.
+            root=Path(folder).resolve(strict=True)
             (root/"media").mkdir()
             (root/"media"/"clip.mp4").write_bytes(b"fixture")
             ev=SimpleNamespace(dataset_root=root,current=dict(
@@ -156,3 +157,7 @@ class Scheduling(unittest.TestCase):
                 (root/"media"/"clip.mp4").write_bytes(b"changed")
                 self.assertFalse(served_handoff(ev))
 
+                (root/"outside.mp4").write_bytes(b"fixture")
+                ev.current["ads"][0]["media_path"]="media/../outside.mp4"
+                with self.assertRaisesRegex(ValueError, "Invalid creative path"):
+                    served_handoff(ev)
