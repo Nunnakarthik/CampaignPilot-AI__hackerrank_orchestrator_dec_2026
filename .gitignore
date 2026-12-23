@@ -109,3 +109,5 @@ Thumbs.db
 Desktop.ini
 $RECYCLE.BIN/
 !.env.example
+
+!/assets/hackerrank-certificate.webp

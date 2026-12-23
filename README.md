@@ -85,9 +85,19 @@ flowchart TD
 
 Private challenge data, observation ledgers, predictions, logs and traces are excluded. The [reproduction guide](docs/reproduction.md) lists the separate inputs required for historical workflows.
 
-## HackerRank achievement
+## HackerRank Achievement
 
-**Rank 2,084 of 4,459 participants** in *Are the Campaigns Working?* at HackerRank Orchestrate, December 2026. This participant-reported rank is separate from the local evaluation.
+**HackerRank Orchestrate — December 2026**
+
+- Final Rank: **2,084 / 4,459 participants**
+- Overall Standing: **Top 46.74%**
+- Challenge: Are the Campaigns Working?
+
+<p align="center">
+  <img src="assets/hackerrank-certificate.webp"
+       alt="Karthik Nunna - HackerRank Orchestrate Certificate"
+       width="750">
+</p>
 
 ## Author and acknowledgements
 
